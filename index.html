@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Pro Pong Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Pro Pong Game</h1>
+
+    <div id="menu">
+        <h2>Welcome to Pong</h2>
+        <label>Winning Score:
+            <select id="winningScore">
+                <option value="5">5</option>
+                <option value="10" selected>10</option>
+                <option value="15">15</option>
+            </select>
+        </label><br>
+        <label>Ball Speed:
+            <select id="ballSpeed">
+                <option value="4">Slow</option>
+                <option value="6" selected>Normal</option>
+                <option value="8">Fast</option>
+            </select>
+        </label><br>
+        <label>AI Difficulty:
+            <select id="aiDifficulty">
+                <option value="3">Easy</option>
+                <option value="4" selected>Medium</option>
+                <option value="6">Hard</option>
+            </select>
+        </label><br>
+        <button id="startBtn">Start Game</button>
+    </div>
+
+    <canvas id="pongCanvas" width="800" height="500"></canvas>
+    <canvas id="effectCanvas" width="800" height="500"></canvas>
+
+    <div id="overlay"></div>
+
+    <audio id="hitSound" src="hit.wav"></audio>
+    <audio id="scoreSound" src="score.wav"></audio>
+    <audio id="winSound" src="win.wav"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
